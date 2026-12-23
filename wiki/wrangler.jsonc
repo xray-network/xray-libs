@@ -10,11 +10,11 @@
   },
   "routes": [
     {
-      "pattern": "wiki.xraynetwork.io/xray-libs",
+      "pattern": "wiki.xraynetwork.io/developers/xray-libs",
       "zone_name": "xraynetwork.io"
     },
     {
-      "pattern": "wiki.xraynetwork.io/xray-libs/*",
+      "pattern": "wiki.xraynetwork.io/developers/xray-libs/*",
       "zone_name": "xraynetwork.io"
     }
   ]

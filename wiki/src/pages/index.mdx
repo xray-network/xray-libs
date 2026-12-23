@@ -1,26 +1,39 @@
 ---
-title: "XRAY Libs"
-description: "The XRAY JavaScript SDK and Cardano protocol libraries."
-pageType: doc-wide
-sidebar: false
-outline: false
-footer: false
+title: "XRAY/Libs SDK"
+description: "JavaScript and TypeScript libraries for building Cardano applications and XRAY mini apps."
 ---
 
-import { HeroArtwork, Link } from "@rspress/core/theme"
+# XRAY/Libs SDK
 
-<div className="spectre-home wiki-placeholder rp-not-doc">
-  <section className="spectre-hero" aria-labelledby="wiki-title">
-    <HeroArtwork />
-    <div className="spectre-hero-grid">
-      <div className="spectre-hero-copy">
-        <h1 id="wiki-title">XRAY Libs</h1>
-        <p className="spectre-lead">The XRAY JavaScript SDK and Cardano protocol libraries.</p>
-        <div className="spectre-actions">
-          <Link className="spectre-button spectre-button--primary" href="/js/">XRAY JS</Link>
-          <Link className="spectre-button spectre-button--secondary" href="/cardano-lib/">Cardano Lib</Link>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
+XRAY/Libs provides a JavaScript and TypeScript SDK for building blockchain applications.
+A wallet can use the Cardano libraries to build transactions. A [mini app](https://wiki.xraynetwork.io/mini-apps/) can use the bridge to request account data or ask XRAY/App to approve a transaction.
+
+[View on GitHub](https://github.com/xray-network/xray-libs)
+
+## Choose a library
+
+- [XRAY/JS](/js/) provides application APIs for working with Cardano addresses and transactions.
+- [Cardano Lib](/cardano-lib/) exposes protocol types, serialization and transaction building.
+- [Mini App Bridge](https://github.com/xray-network/xray-libs/tree/main/js/xray-js-mini-app-bridge) connects a mini app to the host and wallet through versioned APIs.
+
+## Get started
+
+For a standalone application, start with the `@xray-network/xray-js` package. For a mini app,
+use [Mini App Template React](https://wiki.xraynetwork.io/developers/xray-mini-app-template-react/) to see the bridge in a working project.
+
+## Read the latest Cardano block
+
+Install the SDK with `npm install @xray-network/xray-js`. Save this JavaScript as `tip.mjs` and run `node tip.mjs` with Node.js 22 or newer. The Cardano client reads the preview network through its default provider.
+
+```js title="JavaScript" wrapCode
+import { createCardano } from "@xray-network/xray-js/cardano"
+
+const cardano = createCardano({ network: "preview" })
+const tip = await cardano.chain.getTip()
+
+console.log("Latest block", tip.blockNo)
+console.log("Epoch", tip.epochNo)
+console.log("Block hash", tip.hash)
+```
+
+Change `"preview"` to `"mainnet"` to query Cardano mainnet. To call an API over HTTP, follow the [XRAY/Graph Data API guide](https://wiki.xraynetwork.io/developers/xray-graph-api#try-a-free-request).

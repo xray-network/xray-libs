@@ -4,11 +4,11 @@ The `xray-libs` Rspress app serves documentation for the JavaScript SDK and Card
 
 | Page | Public path |
 | --- | --- |
-| XRAY Libs | `/xray-libs/` |
-| XRAY JS | `/xray-libs/js/` |
-| XRAY Cardano Lib | `/xray-libs/cardano-lib/` |
+| XRAY Libs | `/developers/xray-libs/` |
+| XRAY JS | `/developers/xray-libs/js/` |
+| XRAY Cardano Lib | `/developers/xray-libs/cardano-lib/` |
 
-The site builds to `build/xray-libs/`. The `wiki-xray-libs-docs` Worker serves that prefix on
+The site builds to `build/developers/xray-libs/`. The `wiki-xray-libs-docs` Worker serves that prefix on
 `wiki.xraynetwork.io`. Development and preview use port 10006.
 
 Run these commands from `wiki/`.

@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "npm@10.8.2",
   "description": "The XRAY JavaScript SDK and Cardano protocol libraries.",
-  "homepage": "https://wiki.xraynetwork.io/xray-libs/",
+  "homepage": "https://wiki.xraynetwork.io/developers/xray-libs/",
   "scripts": {
     "dev": "rspress dev --host 0.0.0.0 --port 10006",
     "build": "rspress build",
