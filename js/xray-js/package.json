@@ -7,7 +7,7 @@
   "homepage": "https://xray.app",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xray-network/xray.git",
+    "url": "git+https://github.com/xray-network/xray-libs.git",
     "directory": "js/xray-js"
   },
   "publishConfig": {
